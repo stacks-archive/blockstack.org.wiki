@@ -42,4 +42,7 @@ To close out the day, Blockstack Summit 2015 will host a Q&A panel moderated by 
 
 Sponsorship opportunities are still available - please contact blockstack@tuta.io if you are interested in sponsoring Blockstack Summit 2015.
 
+###Code of Conduct  
+All attendees, speakers, and sponsors must adhere to the Blockstack [Code of Conduct](https://github.com/blockstack/blockstack-site/wiki/Blockstack-Event-Code-of-Conduct).  
+
 http://www.blockstack.org/summit
