@@ -26,7 +26,7 @@ Blockstack governance
 
 ###Event Overview
 
-The first half of the day will be dedicated to five-minute Lightning Talks. You can see the list of Lightning Talks that have been scheduled at http://blockstack.org/summit.
+The first half of the day will be dedicated to five-minute Lightning Talks. The full lightning talk schedule can be found on the event website.
 
 The second half of the day will be spent in three workshop sessions with five tracks each, for a total of fifteen workshop discussions. The workshop agenda will be determined by attendees using an “unconference” methodology the day of the event. Attendees will first propose topics during an agenda planning session, and then vote on which topics they wish to discuss. The top fifteen topics will be the ones which get discussed.
 
