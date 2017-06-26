@@ -4,7 +4,7 @@ All attendees, speakers, sponsors and volunteers at our conference are required 
 
 Need Help?
 
-You have our contact details in the emails we've sent.
+Email patrick+summit@blockstack.com.
 
 The Quick Version
 
